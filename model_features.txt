@@ -1,0 +1,24 @@
+Features used by Random Forest model:
+==================================================
+
+1. wavelet_mean
+2. sample_entropy
+3. shannon_entropy
+4. rms
+5. sample_entropy
+6. shannon_entropy
+7. rms
+8. mean_rr
+9. sdnn
+10. rmssd
+11. mean_hr
+12. sample_entropy
+13. shannon_entropy
+14. rms
+15. zero_crossing_rate
+16. sample_entropy
+17. shannon_entropy
+18. rms
+19. emg_activity
+20. emg_mobility
+21. emg_complexity
